@@ -93,7 +93,7 @@ starting with ASUS ROG and Logitech. It is a Cargo workspace:
 
 - `dev` is the default branch and receives all work; `main` receives only releases.
 - A contribution is a pull request into `dev`. CI (`.github/workflows/ci.yml`) runs the
-  [checks](#checks) on it, and the maintainer squash-merges it under one Conventional
+  [checks](#checks) on it, and the maintainer lands it with a merge commit under a Conventional
   Commit title (`feat:`, `fix:`, `refactor:`, `chore:`, `build:`, `docs:`).
 - Record each user-facing change under `## [Unreleased]` in `CHANGELOG.md` in the same
   commit that makes it.
